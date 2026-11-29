@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /RAIL_WORKS_INFINITE_PLANNING.htm
+Disallow: /RAIL_WORKS_INFINITE_PLANNING_files/
+Disallow: /completed_works_form.html
+Disallow: /daily_schedule_table.html
+Disallow: /unlimited_planning_table.html
+Disallow: /CS50%20NOTES.txt
+
+Sitemap: https://jooern81.github.io/portfolio/sitemap.xml

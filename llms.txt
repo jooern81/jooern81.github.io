@@ -1,0 +1,15 @@
+# Joo Ern Chin
+
+> Joo Ern Chin (Chin Joo Ern) is a designer, engineer and researcher based in Singapore. Founding AI Engineer at Visa (Asia Pacific Digital Sales); previously Lead, Analytics & Artificial Intelligence at ST Logistics, Senior Business Intelligence Analyst at Shopee, and engineer/data analyst at SMRT. Engineering Doctorate candidate at Singapore Management University (SMU); MSc in Computing (SMU, Summa Cum Laude) and B.Eng Electrical Engineering with a minor in Product Design (SUTD, First Class Honours, Summa Cum Laude).
+
+## Portfolio
+- [Portfolio home](https://jooern81.github.io/portfolio/): about, career timeline, credentials and all projects
+- [Research: Accuracy Is Not Service (IEEE ICDM 2026)](https://arxiv.org/abs/2609.13840): first-author paper with Shih-Fen Cheng and Aldy Gunawan
+- [Raven Spire](https://jooern81.github.io/portfolio/raven_spire.html): real-time multiplayer psychology game platform
+- [PlusBoard](https://jooern81.github.io/portfolio/plusboard.html): founder and product designer of a better breadboard (Kickstarter 2017)
+- [Optimally Stronger](https://jooern81.github.io/portfolio/influencer.html): AI-run, citation-grounded fitness channel
+- [SPARK](https://jooern81.github.io/portfolio/spark.html): enterprise LLM platform
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/joo-ern-chin-2a2760ab/)
+- [GitHub](https://github.com/jooern81)
